@@ -1,6 +1,6 @@
 # Mind the Tail
 
-An early playable demo of a cozy puzzle game about dropping bendy cats into a basket.
+An early version of a cozy puzzle game about dropping bendy cats into a basket.
 
 **Play:** https://yegor-budnikov.github.io/mind-the-tail/
 
